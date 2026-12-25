@@ -1,10 +1,11 @@
-# Móvil Limpio
+# YouTube limpio
 
-Bloqueador de anuncios para móviles, tablets, teles y proyectores con Android 8 o posterior.
+YouTube sin anuncios para móviles, tablets, teles y proyectores con Android 8 o posterior.
 
 **[Descargar MovilLimpio.apk](https://github.com/Destrais/MovilLimpio-updates/raw/main/MovilLimpio.apk)**
 
-- **YouTube limpio**: YouTube sin anuncios, con su propio icono.
-- **Filtro**: corta anuncios y rastreo en webs y en muchas aplicaciones. Usa la lista AdGuard DNS filter, que se renueva cada día.
+Al abrirla, mira aquí una vez al día si hay versión nueva y pregunta antes de instalarla. No usa VPN ni corre de fondo.
 
-La aplicación busca aquí sus versiones nuevas. No tiene relación con YouTube, Google ni AdGuard.
+La versión 1.1 llevaba un filtro que podía dejar el aparato sin internet. Si la tienes, desinstálala antes de poner esta.
+
+No tiene relación con YouTube ni con Google.
